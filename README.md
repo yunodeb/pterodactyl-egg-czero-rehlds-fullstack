@@ -85,7 +85,6 @@ amxx modules
 version
 game version
 
-
 ## Important Notes
 - This Egg installs Counter-Strike Condition Zero using the czero game directory.
 - ReGameDLL_CS Linux builds may use the cstrike directory internally, the installer handles this when copying files into the Condition Zero installation.
