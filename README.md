@@ -84,6 +84,7 @@ amxx list
 amxx modules
 version
 game version
+```
 
 ## Important Notes
 - This Egg installs Counter-Strike Condition Zero using the czero game directory.
